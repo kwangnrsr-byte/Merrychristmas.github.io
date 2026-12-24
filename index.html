@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071b20">
+<title>A Little Christmas Wish ✦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Itim&family=Kanit:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div><div id="snow" aria-hidden="true"></div>
+<header class="topbar"><div class="brand"><span class="brand-star">✦</span> A LITTLE CHRISTMAS WISH</div><button id="soundToggle" class="sound-toggle" aria-label="เปิดหรือปิดเสียง">♫ <span>เปิดเสียง</span></button></header>
+<main>
+<section class="scene active" id="chatScene" aria-label="ข้อความคริสต์มาส">
+ <div class="scene-kicker">DECEMBER 24 · A LITTLE SURPRISE</div>
+ <div class="chat-shell">
+  <div class="chat-head"><div class="avatar">🎄</div><div><strong>Christmas Messenger</strong><small><i></i> มีข้อความพิเศษถึงคุณ</small></div><span class="head-sparkle">✧</span></div>
+  <div class="chat-body" id="chatBody">
+   <div class="day-pill">คืนนี้มีเรื่องอยากบอก…</div>
+   <div class="bubble-row left"><div class="mini-avatar">🎅🏻</div><div class="bubble-wrap"><div class="bubble">ฮัลโหลลล~ มีใครอยู่ตรงนั้นไหม? 🎄</div><small>ซานต้าส่งข้อความมา · 21:24</small></div></div>
+   <div class="bubble-row left delay"><div class="mini-avatar">🎅🏻</div><div class="bubble-wrap"><div class="bubble">คืนนี้ฉันมีของขวัญเล็ก ๆ อยากมอบให้คนพิเศษคนหนึ่ง…</div><small>ซานต้าส่งข้อความมา</small></div></div>
+   <div class="bubble-row left delay2"><div class="mini-avatar">🎅🏻</div><div class="bubble-wrap"><div class="bubble">แต่ก่อนจะรับของขวัญ ขอถามอะไรหน่อยได้ไหม? ☃️</div><small>ซานต้าส่งข้อความมา</small></div></div>
+   <div class="typing" id="typing"><span></span><span></span><span></span> ซานต้ากำลังพิมพ์</div>
+  </div>
+  <div class="chat-replies" id="chatReplies"><p>คุณจะตอบซานต้าว่าอะไรดี?</p><button class="reply-btn" data-reply="ได้สิ! อยากรู้แล้ว 🎁">ได้สิ! อยากรู้แล้ว 🎁 <b>↗</b></button><button class="reply-btn secondary" data-reply="มีอะไรเซอร์ไพรส์เหรอ? 👀">มีอะไรเซอร์ไพรส์เหรอ? 👀 <b>↗</b></button></div>
+ </div>
+ <div class="bottom-note">A little magic is waiting for you <span>✧</span></div>
+</section>
+<section class="scene" id="globeScene" aria-label="ลูกแก้วหิมะ">
+ <div class="scene-kicker">A MOMENT OF CHRISTMAS MAGIC</div><h1 class="scene-title">คำอวยพรเล็ก ๆ <em>จากลูกแก้วหิมะ</em></h1><p class="scene-desc">ลองเขย่าลูกแก้วดูสิ… อาจมีคำอวยพรซ่อนอยู่ข้างใน ✨</p>
+ <div class="globe-wrap" id="globeWrap"><div class="glow-halo"></div><div class="globe" id="globe" role="button" tabindex="0" aria-label="แตะหรือเขย่าลูกแก้วหิมะ"><div class="globe-shine"></div><div class="globe-scene"><div class="moon">☾</div><div class="tiny-stars">✦　·　✧　·</div><div class="snow-tree tree-back">🌲</div><div class="snow-tree tree-front">🎄</div><div class="snow-ground"></div><div class="globe-snow" id="globeSnow"></div><div class="wish-inside" id="wishInside"><span>✧</span><b>เขย่าสิ</b><small>มีคำอวยพรซ่อนอยู่</small></div></div></div><div class="globe-neck"></div><div class="globe-base"><div class="base-rim"></div><div class="base-label">MERRY & BRIGHT</div><div class="base-gold"></div></div></div>
+ <div class="shake-hint" id="shakeHint"><span class="hand-icon">↻</span> แตะลูกแก้ว หรือกดปุ่มเพื่อเขย่า</div>
+ <div class="wish-progress" id="wishProgress"><span class="wish-dot"></span><span class="wish-dot"></span><span class="wish-dot"></span><small>0 / 3 คำอวยพร</small></div>
+ <div class="wish-popup hidden" id="wishPopup" role="dialog" aria-modal="true" aria-labelledby="wishPopupText"><div class="wish-popup-card"><button class="wish-popup-close" id="closeWishPopup" aria-label="ปิดคำอวยพร">×</button><div class="wish-popup-sparkle">✦</div><p id="wishPopupText"></p><div class="wish-popup-footer">A LITTLE WISH FOR YOU</div></div></div>
+ <button class="shake-btn" id="shakeBtn">✧ เขย่าลูกแก้ว ✧</button>
+ <button class="continue-btn hidden" id="toSanta">รับของขวัญชิ้นสุดท้าย <span>→</span></button>
+</section>
+<section class="scene" id="santaScene" aria-label="ซานต้ามาส่งการ์ด">
+ <div class="scene-kicker">SPECIAL DELIVERY FROM THE NORTH POLE</div><h1 class="scene-title">มีใครมาส่งของขวัญ! <em>Ho Ho Ho~</em></h1><p class="scene-desc">ดูสิ… ซานต้ากับเพื่อนกวางเรนเดียร์มาถึงแล้ว 🦌</p>
+ <div class="arrival-stage"><div class="aurora"></div><div class="moon-big">☾</div><div class="hill hill-one"></div><div class="hill hill-two"></div>
+  <div class="sleigh-flight" id="sleighFlight" aria-label="ซานต้าขี่เลื่อนที่ลากโดยกวางเรนเดียร์">
+   <span class="flight-sparkle sparkle-a">✦</span><span class="flight-sparkle sparkle-b">✧</span><span class="flight-sparkle sparkle-c">✧</span>
+   <svg class="sleigh-art" viewBox="0 0 560 230" role="img" aria-label="ซานตาคลอสบนเลื่อนของขวัญที่มีกวางเรนเดียร์ลาก">
+    <defs><linearGradient id="sleighRed" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e56b61"/><stop offset="1" stop-color="#8d2935"/></linearGradient><linearGradient id="goldMetal" x1="0" x2="1"><stop stop-color="#9b713d"/><stop offset=".5" stop-color="#ffe1a0"/><stop offset="1" stop-color="#a8783d"/></linearGradient></defs>
+    <!-- reins --> <path d="M315 147 C350 135 365 140 393 145" fill="none" stroke="#d8b36f" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 4"/>
+    <!-- sleigh runners --> <path d="M34 190 Q80 211 152 199 Q205 190 262 198" fill="none" stroke="url(#goldMetal)" stroke-width="8" stroke-linecap="round"/><path d="M46 183 Q67 205 102 202" fill="none" stroke="#f5d58e" stroke-width="4" stroke-linecap="round"/>
+    <!-- sleigh body --> <path d="M55 133 Q90 147 132 140 L275 140 Q296 140 301 158 L291 181 Q204 192 101 177 Q68 172 55 153Z" fill="url(#sleighRed)" stroke="#f0c77e" stroke-width="4"/><path d="M64 135 Q39 117 51 100 Q62 87 78 98" fill="none" stroke="#e6bd74" stroke-width="8" stroke-linecap="round"/><path d="M90 145 Q172 158 280 146" fill="none" stroke="#ffcf82" stroke-width="4"/>
+    <!-- gifts --> <g><rect x="220" y="103" width="45" height="38" rx="5" fill="#1f6a55" stroke="#e8c47d" stroke-width="3"/><path d="M242 104v37M220 117h45" stroke="#e8c47d" stroke-width="5"/><path d="M242 104c-18-18-28-2-11 5 8 3 11-5 11-5 8-16 25-8 12 1-7 5-12 4-12 4" fill="none" stroke="#d84c50" stroke-width="5"/></g>
+    <!-- Santa body --> <path d="M128 116 Q134 81 178 82 Q218 83 226 124 L218 153 L130 153Z" fill="#b93643"/><path d="M130 126 Q173 141 222 125 L219 143 Q174 158 131 142Z" fill="#f6e8d2"/><circle cx="177" cy="78" r="37" fill="#f0bd91"/><path d="M143 77 Q145 31 190 37 Q218 40 215 76 Q197 58 178 62 Q157 65 143 77Z" fill="#c93443"/><path d="M145 58 Q178 43 212 60" fill="none" stroke="#fff2dc" stroke-width="13" stroke-linecap="round"/><circle cx="216" cy="73" r="11" fill="#fff2dc"/><path d="M146 85 Q150 120 179 123 Q208 119 212 86 Q203 102 193 99 Q181 113 168 100 Q156 104 146 85Z" fill="#fff7e9"/><circle cx="164" cy="80" r="3.5" fill="#513c35"/><circle cx="190" cy="80" r="3.5" fill="#513c35"/><path d="M171 93 Q178 99 185 93" fill="none" stroke="#a54e4b" stroke-width="3" stroke-linecap="round"/><path d="M149 116 Q176 132 205 116" fill="none" stroke="#fff8e8" stroke-width="7" stroke-linecap="round"/>
+    <!-- waving mitten --> <path d="M211 108 Q230 88 239 70" fill="none" stroke="#b93643" stroke-width="15" stroke-linecap="round"/><circle cx="241" cy="66" r="10" fill="#f4dfc8"/>
+    <!-- reindeer body facing right --> <ellipse cx="412" cy="133" rx="52" ry="31" fill="#b97843"/><path d="M445 124 Q462 103 466 80 L493 79 Q509 84 511 102 L497 126Z" fill="#b97843"/><ellipse cx="505" cy="105" rx="14" ry="10" fill="#8f4e3e"/><circle cx="494" cy="91" r="3.5" fill="#332b28"/><path d="M470 80 Q454 61 462 45 M470 66 Q486 56 482 42 M462 52 Q447 46 449 35 M482 54 Q496 47 496 34" fill="none" stroke="#8a5634" stroke-width="6" stroke-linecap="round"/><path d="M454 81 Q440 68 432 77" fill="#d99a62"/><path d="M389 157 L382 192 M414 158 L414 194 M443 154 L449 190" stroke="#87502f" stroke-width="9" stroke-linecap="round"/><path d="M379 192h15 M408 194h14 M443 190h14" stroke="#f1d4a0" stroke-width="5" stroke-linecap="round"/><path d="M363 124 Q342 112 348 99" fill="none" stroke="#87502f" stroke-width="6" stroke-linecap="round"/><path d="M467 122 Q477 135 489 132" fill="none" stroke="#f3d8b0" stroke-width="5" stroke-linecap="round"/><path d="M394 111 Q412 102 430 111" fill="none" stroke="#e8bd8b" stroke-width="5" stroke-linecap="round"/><circle cx="512" cy="105" r="5" fill="#d94a4a"/>
+    <!-- harness --> <path d="M458 119 Q390 115 321 142" fill="none" stroke="#d6aa62" stroke-width="4"/><path d="M453 128 Q389 130 321 151" fill="none" stroke="#f0d18d" stroke-width="2"/>
+   </svg>
+  </div><div class="arrival-snow" id="arrivalSnow"></div></div>
+ <div class="delivery-caption" id="deliveryCaption">“โฮ่ โฮ่ โฮ่! ซานต้าขี่เลื่อนมาส่งการ์ดให้คุณแล้ว”</div>
+ <button class="open-card-btn" id="openCard">รับการ์ดจากซานต้า <span>✉</span></button>
+ <div class="letter-overlay hidden" id="letterOverlay"><div class="letter-card"><button class="close-letter" id="closeLetter" aria-label="ปิดการ์ด">×</button><div class="letter-top">✦ &nbsp; A CHRISTMAS LETTER &nbsp; ✦</div><div class="letter-decoration">🎄</div><div class="letter-script">Merry Christmas</div><div class="letter-to">ถึงคนพิเศษของฉัน ♡</div><div class="letter-rule">✧ ───────── ✧</div><p class="letter-message">ขอให้คริสต์มาสปีนี้เต็มไปด้วยรอยยิ้ม<br>ขอให้ทุกวันที่กำลังจะมาถึง<br>มีแต่เรื่องราวดี ๆ เข้ามาในชีวิต<br><br>ขอให้สิ่งที่ตั้งใจไว้ค่อย ๆ เป็นจริง<br>มีความสุขกับเรื่องเล็ก ๆ ในทุกวัน<br>และไม่ว่าจะเจออะไร ขอให้รู้ไว้ว่ายังมี<br>คนที่คอยส่งกำลังใจให้เสมอ 🤍</p><div class="letter-sign">ด้วยความปรารถนาดีเสมอ <span>♡</span></div><div class="letter-footer">MAY YOUR DAYS BE MERRY & BRIGHT</div></div></div>
+</section>
+</main>
+<footer>MADE WITH A LITTLE BIT OF MAGIC <span>✦</span> CHRISTMAS 2026</footer>
+<script src="script.js"></script>
+</body></html>
